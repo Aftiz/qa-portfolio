@@ -1,3 +1,5 @@
+# Проект 1 - Логика
+
 <details>
 <summary><strong>Классы эквивалетности</strong></summary>
   
