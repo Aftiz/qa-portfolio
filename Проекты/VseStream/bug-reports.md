@@ -43,12 +43,8 @@
 <tr>
 <td bgcolor="#c9daf8"><strong>Скриншоты</strong></td>
 <td>
-<a href="https://github.com/Aftiz/qa-portfolio/blob/main/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/VseStream/screenshots/BUG-001-1.png">
-<img src="https://raw.githubusercontent.com/Aftiz/qa-portfolio/main/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/VseStream/screenshots/BUG-001-1.png" width="48%" alt="BUG-001-1">
-</a>
-<a href="https://github.com/Aftiz/qa-portfolio/blob/main/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/VseStream/screenshots/BUG-001-2.png">
-<img src="https://raw.githubusercontent.com/Aftiz/qa-portfolio/main/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/VseStream/screenshots/BUG-001-2.png" width="48%" alt="BUG-001-2">
-</a>
+<img src="screenshots/BUG-001-1.png" width="48%">
+<img src="screenshots/BUG-001-2.png" width="48%">
 </td>
 </tr>
 <tr>
@@ -141,11 +137,9 @@
 <td>В левом верхнем углу появляется жёлтый квадрат.</td>
 </tr>
 <tr>
-<td bgcolor="#c9daf8"><strong>Скриншот</strong></td>
+<td bgcolor="#c9daf8"><strong>Скриншоты</strong></td>
 <td>
-<a href="https://github.com/Aftiz/qa-portfolio/blob/main/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/VseStream/screenshots/BUG-002.png">
-<img src="https://raw.githubusercontent.com/Aftiz/qa-portfolio/main/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/VseStream/screenshots/BUG-002.png" width="70%" alt="BUG-002">
-</a>
+<img src="screenshots/BUG-002.png" width="48%">
 </td>
 </tr>
 <tr>
@@ -238,11 +232,9 @@
 <td>Громкость сбрасывается на 100%, а ползунок остаётся в положении, которое выставил модератор. Например, ползунок стоит на 25%, а по факту звук идёт на 100%. При этом уменьшить громкость теперь можно максимум на 25%, так как ниже 0 ползунок опустить нельзя.</td>
 </tr>
 <tr>
-<td bgcolor="#c9daf8"><strong>Скриншот</strong></td>
+<td bgcolor="#c9daf8"><strong>Скриншоты</strong></td>
 <td>
-<a href="https://github.com/Aftiz/qa-portfolio/blob/main/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/VseStream/screenshots/BUG-003.png">
-<img src="https://raw.githubusercontent.com/Aftiz/qa-portfolio/main/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/VseStream/screenshots/BUG-003.png" width="70%" alt="BUG-003">
-</a>
+<img src="screenshots/BUG-003.png" width="48%">
 </td>
 </tr>
 <tr>
@@ -328,11 +320,9 @@
 <td>Открывается карточка с текстом «Не удалось загрузить данные».</td>
 </tr>
 <tr>
-<td bgcolor="#c9daf8"><strong>Скриншот</strong></td>
+<td bgcolor="#c9daf8"><strong>Скриншоты</strong></td>
 <td>
-<a href="https://github.com/Aftiz/qa-portfolio/blob/main/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/VseStream/screenshots/BUG-004.png">
-<img src="https://raw.githubusercontent.com/Aftiz/qa-portfolio/main/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/VseStream/screenshots/BUG-004.png" width="70%" alt="BUG-004">
-</a>
+<img src="screenshots/BUG-004.png" width="48%">
 </td>
 </tr>
 <tr>
